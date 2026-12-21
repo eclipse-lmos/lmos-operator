@@ -15,7 +15,7 @@ plugins {
     id("java")
     val kotlinVersion = "2.4.10"
     val helmVersion = "3.3.1"
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("org.jetbrains.kotlin.plugin.spring") version kotlinVersion
     id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
     id("io.spring.dependency-management") version "1.1.7"
